@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Thêm nhân viên</title>
+</head>
+<body>
+<h1>Thêm nhân viên</h1>
+<form th:action="@{/employees}" th:object="${employee}" method="post">
+    <label>Họ tên:</label>
+    <input type="text" th:field="*{name}" required /><br/>
+
+    <label>Chức vụ:</label>
+    <input type="text" th:field="*{position}" required /><br/>
+
+    <button type="submit">Lưu</button>
+</form>
+</body>
+</html>

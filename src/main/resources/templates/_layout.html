@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Management</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<header>
+    <nav>
+        <a th:href="@{/employees}">Danh sách nhân viên</a> |
+        <a th:href="@{/employees/new}">Thêm nhân viên</a>
+    </nav>
+</header>
+
+<main>
+    <!-- Đây là nơi Thymeleaf chèn nội dung trang con -->
+    <div th:insert="~{::content}"></div>
+</main>
+
+</body>
+</html>
